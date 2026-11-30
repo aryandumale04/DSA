@@ -1,0 +1,184 @@
+I. FOR-loop
+	for(initialization; condition; increment/decrement) {}
+
+
+
+BREAK :  breaks the loop entirely and moves to next line of code
+CONTINUE : breaks the current iteration only
+
+
+
+
+II. while loop 
+
+
+initialization 
+while(condition) {
+	//code
+	increment/decrement
+}
+
+
+
+III. do - while loop
+
+do {
+}while(condition);
+
+// will atleast run once
+
+
+
+
+01 :  print counting from 1 to n  : 
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+
+        for (int i = 1; i <= n; i++) {
+            System.out.println(i);
+        }
+    }
+}
+
+
+
+02. print counting from n to 1
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+
+        for (int i = n; i >= 1; i--) {
+            System.out.println(i);
+        }
+    }
+}
+
+03.  print 10 multiples of n 
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(i * n);
+        }
+    }
+}
+
+
+04. print your name 100 times 
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n =  sc.nextInt();
+
+        for (int i = 1; i <= 100; i++) {
+            System.out.println("Ubito Uchiha");
+        }
+    }
+}
+
+
+05.print all prime numbers from 1 to 100 
+
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n =  sc.nextInt();
+
+
+        // i need to print all prime numbers from 1 to 100 
+            for (int i = 2; i <=100; i++) {
+                // for each of these numbers check whether they are prime
+                boolean isPrime = true; 
+                for (int j = 2; j*j <= i; j++) {
+                    if (i % j == 0)  {
+                        isPrime = false;
+                        break;
+                    }
+                }
+
+                if (isPrime) {
+                    System.out.println(i);
+                }
+                
+            }
+    }
+}
+
+
+
+
+06. print all even numbers from 1 to 100
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n =  sc.nextInt();
+
+
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 == 0) {
+                System.out.println(i);
+            }
+        }
+    }
+}
+
+
+
+07. sum of all numbers from 1 to n 
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n =  sc.nextInt();
+        long sum  = 0;
+
+        for (int i = 1; i <= n; i++) {
+                sum += i;
+            }
+        System.out.println(sum);
+        
+    }
+}
+
+
+
+08.  numbers in the range 50 - 100 which are perfectly divisible by 7 
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n =  sc.nextInt();
+        // long sum  = 0;
+
+        for (int i = 50; i <= 100; i++) {
+                if( i % 7 == 0) {
+                    System.out.println(i);
+                }
+                
+            }
+        
+        
+    }
+}
