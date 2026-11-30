@@ -1,0 +1,166 @@
+I. IF - statement
+
+
+if (condition) {}
+
+// thus we can see else is not mandatory , only if can work
+public class Main {
+    public static void main(String[] args) {
+        boolean greet = false;
+        if(greet) {
+            System.out.println("Hello Aryan!");
+        }
+    }
+}
+
+
+
+
+
+II. IF-ELSE-statement
+
+if (condition) {
+} else {
+	// no condition required  as this code runs when if condition is not met
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+        int greet = 18;
+        if(greet > 18) {
+            System.out.println("You can vote.");
+        } else {
+            System.out.println("You cannot vote.");
+        }
+    }
+}
+
+
+
+
+III.IF-ELSE-IF-statement
+
+if (condition1) {}
+else if (condition 2) {} 
+else {
+	// default i.e if none of the conditions are true then this will execute
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+        int greet = 1;
+        if(greet > 18) {
+            System.out.println("You can vote.");
+        } else if (greet == 18) {
+            System.out.println("You will be able to vote soon.");
+        } else {
+            System.out.println("You cannot vote.");
+        }
+    }
+}
+
+
+here the else block is optional
+
+IV. NESTED-IF-ELSE-statement
+if () {
+	if () {}
+	else {}
+}
+else {}
+
+
+
+public class Main {
+    public static void main(String[] args) {
+        boolean greet = true;
+        int age =  17;
+        if(greet) {
+            System.out.println("Hi.");
+            if (age >= 18) {
+                System.out.println("You can vote.");
+            } else {
+                System.out.println("You cannot vote.");
+            }
+        }  else {
+            System.out.println("Bye.");
+        }
+    }
+}
+
+
+V. TERNARY OPEARATOR 
+
+(condition) ? value-to-return-on-true-condition : value-to-return-on-false-condition;
+
+
+public class Main {
+    public static void main(String[] args) {
+        boolean greet =  true;
+        boolean print = (greet) ? true : false;
+        if(print) {
+            System.out.println("Here is the greet");
+        } else {
+            System.out.println("No greet for you.");
+        }
+    }
+}
+
+
+VI. SWITCH-statement
+
+	switch(expression) {
+	
+	case value1 : 
+		//code
+		break;
+	case value2 : 
+		//code
+		break;
+	case value3 : 
+		//code
+		break;
+	case value4 : 
+		//code
+		break;
+	default : 
+		//optional  and no break needed here
+}
+
+
+
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String day =  sc.nextLine();
+        switch(day) {
+            case "Monday" : 
+                System.out.println("30/11/2026");
+                break;
+            case "Tuesday" : 
+                System.out.println("1/12/2026");
+                break;
+            case "Wednesday" : 
+                System.out.println("2/12/2026");
+                break;
+            case "Thursday" : 
+                System.out.println("3/12/2026");
+                break;
+            case "Friday"  :
+                System.out.println("4/12/2026");
+                break;
+            case "Saturday" :
+                System.out.println("5/12/2026");
+                break;
+            case "Sunday" : 
+                System.out.println("6/12/2026");
+                break;
+
+           default : 
+                System.out.println("Incorrect");
+        }
+    }
+}
